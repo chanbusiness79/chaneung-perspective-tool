@@ -4,6 +4,8 @@
 
 포토샵에서 투시 가이드를 만드는 플러그인입니다. 최신 버전은 **1.0.25**입니다.
 
+만든이: [@cha_neung](https://x.com/cha_neung)
+
 ## [설치 파일 받기](https://github.com/chanbusiness79/chaneung-perspective-tool/raw/main/Chaneung-Perspective-tool.zip)
 
 1. 압축을 풀고 `Chaneung-Perspective-tool.ccx`를 더블클릭합니다. Creative Cloud 앱이 필요합니다.
